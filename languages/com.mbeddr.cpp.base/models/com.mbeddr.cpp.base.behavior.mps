@@ -4235,19 +4235,9 @@
       <property role="13i0iv" value="false" />
       <property role="13i0it" value="false" />
       <property role="TrG5h" value="getContributedLocalVariables" />
-      <ref role="13i0hy" to="rj8d:1OcdQnyTC1X" resolve="getContributedLocalVariables" />
+      <ref role="13i0hy" to="rj8d:3LB9aGm4C$b" resolve="getContributedLocalVariables" />
       <node concept="3Tm1VV" id="6ddXmWdIrFm" role="1B3o_S" />
       <node concept="3clFbS" id="6ddXmWdIrFs" role="3clF47">
-        <node concept="3clFbF" id="6ddXmWdIrFy" role="3cqZAp">
-          <node concept="2OqwBi" id="6ddXmWdIrFv" role="3clFbG">
-            <node concept="13iAh5" id="6ddXmWdIrFw" role="2Oq$k0">
-              <ref role="3eA5LN" to="c4fa:1OcdQnySJNS" resolve="ILocalVarScopeProvider" />
-            </node>
-            <node concept="3zqWPK" id="62SrzyM_KXo" role="2OqNvi">
-              <ref role="37wK5l" to="rj8d:1OcdQnyTC1X" resolve="getContributedLocalVariables" />
-            </node>
-          </node>
-        </node>
         <node concept="3cpWs8" id="6ddXmWdIs5B" role="3cqZAp">
           <node concept="3cpWsn" id="6ddXmWdIs5E" role="3cpWs9">
             <property role="TrG5h" value="declarations" />
@@ -4382,8 +4372,12 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="6ddXmWdIrFt" role="3clF45">
-        <node concept="3Tqbb2" id="6ddXmWdIrFu" role="A3Ik2">
+      <node concept="37vLTG" id="4YOx14cWljM" role="3clF46">
+        <property role="TrG5h" value="node" />
+        <node concept="3Tqbb2" id="4YOx14cWljN" role="1tU5fm" />
+      </node>
+      <node concept="A3Dl8" id="4YOx14cWljO" role="3clF45">
+        <node concept="3Tqbb2" id="4YOx14cWljP" role="A3Ik2">
           <ref role="ehGHo" to="c4fa:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
         </node>
       </node>
