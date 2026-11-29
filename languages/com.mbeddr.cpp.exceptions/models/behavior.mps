@@ -43,11 +43,13 @@
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
         <reference id="1068581517664" name="variableDeclaration" index="3cqZAo" />
       </concept>
+      <concept id="1068498886292" name="jetbrains.mps.baseLanguage.structure.ParameterDeclaration" flags="ir" index="37vLTG" />
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
       <concept id="1068580123132" name="jetbrains.mps.baseLanguage.structure.BaseMethodDeclaration" flags="ng" index="3clF44">
         <child id="1068580123133" name="returnType" index="3clF45" />
+        <child id="1068580123134" name="parameter" index="3clF46" />
         <child id="1068580123135" name="body" index="3clF47" />
       </concept>
       <concept id="1068580123155" name="jetbrains.mps.baseLanguage.structure.ExpressionStatement" flags="nn" index="3clFbF">
@@ -121,7 +123,7 @@
       <property role="13i0iv" value="false" />
       <property role="13i0it" value="false" />
       <property role="TrG5h" value="getContributedLocalVariables" />
-      <ref role="13i0hy" to="rj8d:1OcdQnyTC1X" resolve="getContributedLocalVariables" />
+      <ref role="13i0hy" to="rj8d:3LB9aGm4C$b" resolve="getContributedLocalVariables" />
       <node concept="3Tm1VV" id="1OcdQnyTC25" role="1B3o_S" />
       <node concept="3clFbS" id="1OcdQnyTC26" role="3clF47">
         <node concept="3cpWs8" id="6viY8n1ptZR" role="3cqZAp">
@@ -182,8 +184,12 @@
           </node>
         </node>
       </node>
-      <node concept="A3Dl8" id="1OcdQnyTC27" role="3clF45">
-        <node concept="3Tqbb2" id="1OcdQnyTC28" role="A3Ik2">
+      <node concept="37vLTG" id="4YOx14cWlk0" role="3clF46">
+        <property role="TrG5h" value="node" />
+        <node concept="3Tqbb2" id="4YOx14cWlk1" role="1tU5fm" />
+      </node>
+      <node concept="A3Dl8" id="4YOx14cWlk2" role="3clF45">
+        <node concept="3Tqbb2" id="4YOx14cWlk3" role="A3Ik2">
           <ref role="ehGHo" to="c4fa:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
         </node>
       </node>

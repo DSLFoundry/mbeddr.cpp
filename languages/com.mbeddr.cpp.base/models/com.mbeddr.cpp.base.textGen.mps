@@ -156,7 +156,6 @@
       <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
         <child id="1144104376918" name="parameter" index="1xVPHs" />
       </concept>
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
@@ -2770,7 +2769,7 @@
                 <ref role="37wK5l" to="hwgx:3x8oZgL6CjW" resolve="processedName" />
                 <node concept="2OqwBi" id="62SrzyM_L0G" role="37wK5m">
                   <node concept="117lpO" id="62SrzyM_L0H" role="2Oq$k0" />
-                  <node concept="2qgKlT" id="62SrzyM_L0I" role="2OqNvi">
+                  <node concept="3zqWPK" id="4YOx14daXOp" role="2OqNvi">
                     <ref role="37wK5l" to="qd6m:19a6$uAAq0e" resolve="getMangledName" />
                   </node>
                 </node>
