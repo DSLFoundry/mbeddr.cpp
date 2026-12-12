@@ -380,26 +380,22 @@
       <node concept="3dgokm" id="2_lkiVk6o3L" role="1N6uqs">
         <node concept="3clFbS" id="2_lkiVk6o3N" role="2VODD2">
           <node concept="3clFbF" id="2_lkiVk6o6J" role="3cqZAp">
-            <node concept="2YIFZM" id="5CkU_dHifXP" role="3clFbG">
-              <ref role="1Pybhc" to="o8zo:4IP40Bi3e_R" resolve="ListScope" />
-              <ref role="37wK5l" to="o8zo:3jEbQoczdCs" resolve="forResolvableElements" />
-              <node concept="2OqwBi" id="5CkU_dHifXR" role="37wK5m">
-                <node concept="2OqwBi" id="5CkU_dHifXS" role="2Oq$k0">
-                  <node concept="2rP1CM" id="5CkU_dHifXT" role="2Oq$k0" />
-                  <node concept="2Xjw5R" id="5CkU_dHifXU" role="2OqNvi">
-                    <node concept="1xMEDy" id="5CkU_dHifXV" role="1xVPHs">
-                      <node concept="chp4Y" id="5CkU_dHifXW" role="ri$Ld">
-                        <ref role="cht4Q" to="vs0r:6clJcrJXo2z" resolve="IVisibleElementProvider" />
-                      </node>
+            <node concept="2OqwBi" id="5CkU_dHifXR" role="3clFbG">
+              <node concept="2OqwBi" id="5CkU_dHifXS" role="2Oq$k0">
+                <node concept="2rP1CM" id="5CkU_dHifXT" role="2Oq$k0" />
+                <node concept="2Xjw5R" id="5CkU_dHifXU" role="2OqNvi">
+                  <node concept="1xMEDy" id="5CkU_dHifXV" role="1xVPHs">
+                    <node concept="chp4Y" id="5CkU_dHifXW" role="ri$Ld">
+                      <ref role="cht4Q" to="vs0r:6clJcrJXo2z" resolve="IVisibleElementProvider" />
                     </node>
-                    <node concept="1xIGOp" id="5CkU_dHifXX" role="1xVPHs" />
                   </node>
+                  <node concept="1xIGOp" id="5CkU_dHifXX" role="1xVPHs" />
                 </node>
-                <node concept="3zqWPK" id="62SrzyM_L4H" role="2OqNvi">
-                  <ref role="37wK5l" to="hwgx:3g6LnlWuSo8" resolve="visibleContentsOfTypeAsSequence" />
-                  <node concept="35c_gC" id="4YOx14d5Kvr" role="37wK5m">
-                    <ref role="35c_gD" to="1yyn:2_lkiVjZerV" resolve="TemplateFunction" />
-                  </node>
+              </node>
+              <node concept="3zqWPK" id="62SrzyM_L4H" role="2OqNvi">
+                <ref role="37wK5l" to="hwgx:79$zShlSHxZ" resolve="visibleContentsOfType" />
+                <node concept="35c_gC" id="4YOx14d5Kvr" role="37wK5m">
+                  <ref role="35c_gD" to="1yyn:2_lkiVjZerV" resolve="TemplateFunction" />
                 </node>
               </node>
             </node>
