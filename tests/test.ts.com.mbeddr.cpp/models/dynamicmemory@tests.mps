@@ -126,6 +126,9 @@
       </concept>
     </language>
     <language id="6d11763d-483d-4b2b-8efc-09336c1b0001" name="com.mbeddr.core.modules">
+      <concept id="8105003328814797298" name="com.mbeddr.core.modules.structure.IFunctionLike" flags="ngI" index="2H9T1B">
+        <child id="5708867820623310661" name="arguments" index="1UOdpc" />
+      </concept>
       <concept id="6437088627575722813" name="com.mbeddr.core.modules.structure.Module" flags="ng" index="N3F4X">
         <child id="6437088627575722833" name="contents" index="N3F5h" />
       </concept>
@@ -136,6 +139,7 @@
         <child id="4185783222026475860" name="body" index="3XIRFX" />
       </concept>
       <concept id="8934095934011938595" name="com.mbeddr.core.modules.structure.EmptyModuleContent" flags="ng" index="2NXPZ9" />
+      <concept id="7892328519581704407" name="com.mbeddr.core.modules.structure.Argument" flags="ng" index="19RgSI" />
     </language>
     <language id="b341759a-c721-4072-90cf-328bb2724684" name="com.mbeddr.cpp.expressions">
       <concept id="5044697665789435301" name="com.mbeddr.cpp.expressions.structure.AttributeRef" flags="ng" index="3mBk1D">
@@ -234,6 +238,24 @@
             <node concept="2dFNQU" id="72UYQRWDO$t" role="2C2TGm">
               <property role="2caQfQ" value="false" />
               <property role="2c7vTL" value="false" />
+            </node>
+          </node>
+          <node concept="2gom5y" id="6pWeOdrufN8" role="3mBdys">
+            <property role="3BMcJd" value="false" />
+            <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+            <property role="TrG5h" value="SomeClass" />
+            <ref role="2gom41" node="1gzloVU_9IW" resolve="SomeClass" />
+            <node concept="3XIRFW" id="6pWeOdrufN9" role="1IVm9U" />
+            <node concept="2dFNQU" id="6pWeOdrufNa" role="2C2TGm">
+              <property role="2caQfQ" value="false" />
+              <property role="2c7vTL" value="false" />
+            </node>
+            <node concept="19RgSI" id="6pWeOdrufWu" role="1UOdpc">
+              <property role="TrG5h" value="value" />
+              <node concept="26Vqpk" id="6pWeOdrufWv" role="2C2TGm">
+                <property role="2c7vTL" value="false" />
+                <property role="2caQfQ" value="false" />
+              </node>
             </node>
           </node>
         </node>
@@ -356,7 +378,7 @@
                 <node concept="3jnB3A" id="72UYQRWEzYA" role="1RfGkM">
                   <property role="2caQfQ" value="false" />
                   <property role="2c7vTL" value="false" />
-                  <ref role="3jnSvj" node="72UYQRWDO$r" resolve="SomeClass" />
+                  <ref role="3jnSvj" node="6pWeOdrufN8" resolve="SomeClass" />
                   <node concept="3TlMh9" id="72UYQRWE$0J" role="3jnSvg">
                     <property role="2hmy$m" value="500" />
                   </node>
