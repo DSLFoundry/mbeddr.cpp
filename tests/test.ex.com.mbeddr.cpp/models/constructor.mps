@@ -177,6 +177,7 @@
       <concept id="4620120465980402700" name="com.mbeddr.core.expressions.structure.GenericDotExpression" flags="ng" index="2qmXGp">
         <child id="7034214596252529803" name="target" index="1ESnxz" />
       </concept>
+      <concept id="5763383285156373013" name="com.mbeddr.core.expressions.structure.PlusExpression" flags="ng" index="2BOciq" />
       <concept id="318113533128716675" name="com.mbeddr.core.expressions.structure.ITyped" flags="ngI" index="2C2TGh">
         <child id="318113533128716676" name="type" index="2C2TGm" />
       </concept>
@@ -359,6 +360,198 @@
         </node>
       </node>
     </node>
+    <node concept="2NXPZ9" id="4lEdwLPdiQB" role="N3F5h">
+      <property role="TrG5h" value="empty_1766053200000_1" />
+    </node>
+    <node concept="3mBW2U" id="4lEdwLPdiQC" role="N3F5h">
+      <property role="2OOxQR" value="true" />
+      <property role="TrG5h" value="NestedOuter" />
+      <node concept="2gom5y" id="4lEdwLPdiQD" role="3mBdys">
+        <property role="3BMcJd" value="false" />
+        <property role="TrG5h" value="NestedOuter" />
+        <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+        <ref role="2gom41" node="4lEdwLPdiQC" resolve="NestedOuter" />
+        <node concept="3XIRFW" id="4lEdwLPdiQE" role="1IVm9U" />
+        <node concept="2dFNQU" id="4lEdwLPdiQF" role="2C2TGm">
+          <property role="2c7vTL" value="false" />
+          <property role="2caQfQ" value="false" />
+        </node>
+      </node>
+      <node concept="3mBW2U" id="4lEdwLPdiQG" role="3mBdys">
+        <property role="TrG5h" value="NestedInner" />
+        <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+        <node concept="3mBbG7" id="4lEdwLPdiQH" role="3mBdys">
+          <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+          <property role="TrG5h" value="value" />
+          <node concept="3TlMh9" id="4lEdwLPdiQI" role="3XIe9u">
+            <property role="2hmy$m" value="0" />
+          </node>
+          <node concept="26Vqph" id="4lEdwLPdiQJ" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+          </node>
+        </node>
+        <node concept="2gom5y" id="4lEdwLPdiQK" role="3mBdys">
+          <property role="3BMcJd" value="false" />
+          <property role="TrG5h" value="NestedInner" />
+          <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+          <ref role="2gom41" node="4lEdwLPdiQG" resolve="NestedInner" />
+          <node concept="3XIRFW" id="4lEdwLPdiQL" role="1IVm9U" />
+          <node concept="z11KY" id="4lEdwLPdiQM" role="1YC0t0">
+            <ref role="yVOcQ" node="4lEdwLPdiQH" resolve="value" />
+            <node concept="3ZUYvv" id="4lEdwLPdiQN" role="yU53$">
+              <ref role="3ZUYvu" node="4lEdwLPdiQO" resolve="v" />
+            </node>
+          </node>
+          <node concept="19RgSI" id="4lEdwLPdiQO" role="1UOdpc">
+            <property role="TrG5h" value="v" />
+            <node concept="26Vqph" id="4lEdwLPdiQP" role="2C2TGm">
+              <property role="2c7vTL" value="false" />
+              <property role="2caQfQ" value="false" />
+            </node>
+          </node>
+          <node concept="2dFNQU" id="4lEdwLPdiQQ" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+          </node>
+        </node>
+        <node concept="2gom5y" id="4lEdwLPdiQR" role="3mBdys">
+          <property role="3BMcJd" value="true" />
+          <property role="TrG5h" value="NestedInner" />
+          <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+          <ref role="2gom41" node="4lEdwLPdiQG" resolve="NestedInner" />
+          <node concept="3XIRFW" id="4lEdwLPdiQS" role="1IVm9U" />
+          <node concept="2dFNQU" id="4lEdwLPdiQT" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+          </node>
+        </node>
+        <node concept="3mBW2U" id="4lEdwLPdiQU" role="3mBdys">
+          <property role="TrG5h" value="NestedDeep" />
+          <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+          <node concept="3mBbG7" id="4lEdwLPdiQV" role="3mBdys">
+            <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+            <property role="TrG5h" value="value" />
+            <node concept="3TlMh9" id="4lEdwLPdiQW" role="3XIe9u">
+              <property role="2hmy$m" value="0" />
+            </node>
+            <node concept="26Vqph" id="4lEdwLPdiQX" role="2C2TGm">
+              <property role="2c7vTL" value="false" />
+              <property role="2caQfQ" value="false" />
+            </node>
+          </node>
+          <node concept="2gom5y" id="4lEdwLPdiQY" role="3mBdys">
+            <property role="3BMcJd" value="false" />
+            <property role="TrG5h" value="NestedDeep" />
+            <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+            <ref role="2gom41" node="4lEdwLPdiQU" resolve="NestedDeep" />
+            <node concept="3XIRFW" id="4lEdwLPdiQZ" role="1IVm9U" />
+            <node concept="z11KY" id="4lEdwLPdiR0" role="1YC0t0">
+              <ref role="yVOcQ" node="4lEdwLPdiQV" resolve="value" />
+              <node concept="3ZUYvv" id="4lEdwLPdiR1" role="yU53$">
+                <ref role="3ZUYvu" node="4lEdwLPdiR2" resolve="v" />
+              </node>
+            </node>
+            <node concept="19RgSI" id="4lEdwLPdiR2" role="1UOdpc">
+              <property role="TrG5h" value="v" />
+              <node concept="26Vqph" id="4lEdwLPdiR3" role="2C2TGm">
+                <property role="2c7vTL" value="false" />
+                <property role="2caQfQ" value="false" />
+              </node>
+            </node>
+            <node concept="2dFNQU" id="4lEdwLPdiR4" role="2C2TGm">
+              <property role="2c7vTL" value="false" />
+              <property role="2caQfQ" value="false" />
+            </node>
+          </node>
+          <node concept="2gom5y" id="4lEdwLPdiR5" role="3mBdys">
+            <property role="3BMcJd" value="true" />
+            <property role="TrG5h" value="NestedDeep" />
+            <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+            <ref role="2gom41" node="4lEdwLPdiQU" resolve="NestedDeep" />
+            <node concept="3XIRFW" id="4lEdwLPdiR6" role="1IVm9U" />
+            <node concept="2dFNQU" id="4lEdwLPdiR7" role="2C2TGm">
+              <property role="2c7vTL" value="false" />
+              <property role="2caQfQ" value="false" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mB1cK" id="4lEdwLPdiR8" role="3mBdys">
+          <property role="TrG5h" value="deepValue" />
+          <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+          <node concept="26Vqph" id="4lEdwLPdiR9" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+          </node>
+          <node concept="3XIRFW" id="4lEdwLPdiRa" role="3XIRFX">
+            <node concept="2dywKE" id="4lEdwLPdiRb" role="3XIRFZ">
+              <property role="TrG5h" value="deep" />
+              <ref role="2esx9c" node="4lEdwLPdiQY" resolve="NestedDeep" />
+              <node concept="3TlMh9" id="4lEdwLPdiRc" role="2enIz8">
+                <property role="2hmy$m" value="2" />
+              </node>
+              <node concept="3mBfEi" id="4lEdwLPdiRd" role="2C2TGm">
+                <property role="2c7vTL" value="false" />
+                <property role="2caQfQ" value="false" />
+                <ref role="3mBfEM" node="4lEdwLPdiQU" resolve="NestedDeep" />
+              </node>
+            </node>
+            <node concept="2BFjQ_" id="4lEdwLPdiRe" role="3XIRFZ">
+              <node concept="2qmXGp" id="4lEdwLPdiRf" role="2BFjQA">
+                <node concept="3mBk1D" id="4lEdwLPdiRg" role="1ESnxz">
+                  <ref role="3mBk1B" node="4lEdwLPdiQV" resolve="value" />
+                </node>
+                <node concept="3ZVu4v" id="4lEdwLPdiRh" role="1_9fRO">
+                  <ref role="3ZVs_2" node="4lEdwLPdiRb" resolve="deep" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3mB1cK" id="4lEdwLPdiRi" role="3mBdys">
+        <property role="TrG5h" value="innerValues" />
+        <property role="1wg9_F" value="2Ai0Gt9ODIs/public" />
+        <node concept="26Vqph" id="4lEdwLPdiRj" role="2C2TGm">
+          <property role="2c7vTL" value="false" />
+          <property role="2caQfQ" value="false" />
+        </node>
+        <node concept="3XIRFW" id="4lEdwLPdiRk" role="3XIRFX">
+          <node concept="2dywKE" id="4lEdwLPdiRl" role="3XIRFZ">
+            <property role="TrG5h" value="inner" />
+            <ref role="2esx9c" node="4lEdwLPdiQK" resolve="NestedInner" />
+            <node concept="3TlMh9" id="4lEdwLPdiRm" role="2enIz8">
+              <property role="2hmy$m" value="1" />
+            </node>
+            <node concept="3mBfEi" id="4lEdwLPdiRn" role="2C2TGm">
+              <property role="2c7vTL" value="false" />
+              <property role="2caQfQ" value="false" />
+              <ref role="3mBfEM" node="4lEdwLPdiQG" resolve="NestedInner" />
+            </node>
+          </node>
+          <node concept="2BFjQ_" id="4lEdwLPdiRo" role="3XIRFZ">
+            <node concept="2BOciq" id="4lEdwLPdiRp" role="2BFjQA">
+              <node concept="2qmXGp" id="4lEdwLPdiRq" role="3TlMhI">
+                <node concept="3mBk1D" id="4lEdwLPdiRr" role="1ESnxz">
+                  <ref role="3mBk1B" node="4lEdwLPdiQH" resolve="value" />
+                </node>
+                <node concept="3ZVu4v" id="4lEdwLPdiRs" role="1_9fRO">
+                  <ref role="3ZVs_2" node="4lEdwLPdiRl" resolve="inner" />
+                </node>
+              </node>
+              <node concept="2qmXGp" id="4lEdwLPdiRt" role="3TlMhJ">
+                <node concept="3mBbHP" id="4lEdwLPdiRu" role="1ESnxz">
+                  <ref role="3mBbHN" node="4lEdwLPdiR8" resolve="deepValue" />
+                </node>
+                <node concept="3ZVu4v" id="4lEdwLPdiRv" role="1_9fRO">
+                  <ref role="3ZVs_2" node="4lEdwLPdiRl" resolve="inner" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="2NXPZ9" id="6_kdBKMTkBX" role="N3F5h">
       <property role="TrG5h" value="empty_1527673083315_1" />
     </node>
@@ -435,6 +628,41 @@
         </node>
       </node>
     </node>
+    <node concept="2NXPZ9" id="4lEdwLPdiVJ" role="N3F5h">
+      <property role="TrG5h" value="empty_1766053200000_2" />
+    </node>
+    <node concept="c0Qz5" id="4lEdwLPdiVK" role="N3F5h">
+      <property role="2OOxQR" value="true" />
+      <property role="TrG5h" value="nestedClassConstructorsTC" />
+      <node concept="19Rifw" id="4lEdwLPdiVL" role="2C2TGm">
+        <property role="2c7vTL" value="false" />
+        <property role="2caQfQ" value="false" />
+      </node>
+      <node concept="3XIRFW" id="4lEdwLPdiVM" role="c0Qz3">
+        <node concept="2dywKE" id="4lEdwLPdiVN" role="3XIRFZ">
+          <property role="TrG5h" value="outer" />
+          <ref role="2esx9c" node="4lEdwLPdiQD" resolve="NestedOuter" />
+          <node concept="3mBfEi" id="4lEdwLPdiVO" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+            <ref role="3mBfEM" node="4lEdwLPdiQC" resolve="NestedOuter" />
+          </node>
+        </node>
+        <node concept="2N2KuS" id="4lEdwLPdiVP" role="3XIRFZ">
+          <node concept="3TlMh9" id="4lEdwLPdiVQ" role="2N2GHh">
+            <property role="2hmy$m" value="3" />
+          </node>
+          <node concept="2qmXGp" id="4lEdwLPdiVR" role="2N2GHg">
+            <node concept="3mBbHP" id="4lEdwLPdiVS" role="1ESnxz">
+              <ref role="3mBbHN" node="4lEdwLPdiRi" resolve="innerValues" />
+            </node>
+            <node concept="3ZVu4v" id="4lEdwLPdiVT" role="1_9fRO">
+              <ref role="3ZVs_2" node="4lEdwLPdiVN" resolve="outer" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="2NXPZ9" id="2QzMXD3t6z3" role="N3F5h">
       <property role="TrG5h" value="empty_1529479746392_6" />
     </node>
@@ -443,6 +671,9 @@
       <property role="TrG5h" value="main" />
       <node concept="3cM6IN" id="2QzMXD3t6Cx" role="lIfQt">
         <ref role="3cM6IK" node="72UYQRWMsqO" resolve="constructorTC1" />
+      </node>
+      <node concept="3cM6IN" id="4lEdwLPdj5A" role="lIfQt">
+        <ref role="3cM6IK" node="4lEdwLPdiVK" resolve="nestedClassConstructorsTC" />
       </node>
     </node>
   </node>

@@ -15,7 +15,7 @@
     <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="f5gc" ref="r:6a521ed1-40f9-42de-a2e3-a84be0e00a18(com.mbeddr.cpp.templates.textGen)" />
-    <import index="pmno" ref="r:fb787694-3ba8-4e1e-89dc-c410426eb36e(com.mbeddr.cpp.modules.gen.structure)" implicit="true" />
+    <import index="pmno" ref="r:fb787694-3ba8-4e1e-89dc-c410426eb36e(com.mbeddr.cpp.modules.gen.structure)" />
     <import index="qd6m" ref="r:c4c3f7d3-0acf-4671-a134-5fab66c4e637(com.mbeddr.core.modules.behavior)" implicit="true" />
     <import index="tpcu" ref="r:00000000-0000-4000-0000-011c89590282(jetbrains.mps.lang.core.behavior)" implicit="true" />
     <import index="zhp8" ref="r:66d213c1-a12b-4017-8dd5-0423703c30a9(com.mbeddr.cpp.operator_overload.structure)" implicit="true" />
@@ -80,6 +80,7 @@
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
+      <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
       <concept id="1163668896201" name="jetbrains.mps.baseLanguage.structure.TernaryOperatorExpression" flags="nn" index="3K4zz7">
         <child id="1163668914799" name="condition" index="3K4Cdx" />
         <child id="1163668922816" name="ifTrue" index="3K4E3e" />
@@ -349,6 +350,29 @@
     <ref role="WuzLi" to="pmno:7DDmkzf7zb" resolve="GenConstructorPrototype" />
     <node concept="11bSqf" id="7DDmkzhCz0" role="11c4hB">
       <node concept="3clFbS" id="7DDmkzhCz1" role="2VODD2">
+        <node concept="3clFbJ" id="4lEdwLPbaAn" role="3cqZAp">
+          <node concept="3y3z36" id="4lEdwLPbaAo" role="3clFbw">
+            <node concept="2OqwBi" id="4lEdwLPbaAp" role="3uHU7B">
+              <node concept="117lpO" id="4lEdwLPbaAq" role="2Oq$k0" />
+              <node concept="3TrcHB" id="4lEdwLPbaAr" role="2OqNvi">
+                <ref role="3TsBF5" to="pmno:4lEdwLPba_k" resolve="qualifier" />
+              </node>
+            </node>
+            <node concept="10Nm6u" id="4lEdwLPbaAs" role="3uHU7w" />
+          </node>
+          <node concept="3clFbS" id="4lEdwLPbaAt" role="3clFbx">
+            <node concept="lc7rE" id="4lEdwLPbaAu" role="3cqZAp">
+              <node concept="l9hG8" id="4lEdwLPbaAv" role="lcghm">
+                <node concept="2OqwBi" id="4lEdwLPbaAw" role="lb14g">
+                  <node concept="117lpO" id="4lEdwLPbaAx" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="4lEdwLPbaAy" role="2OqNvi">
+                    <ref role="3TsBF5" to="pmno:4lEdwLPba_k" resolve="qualifier" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="lc7rE" id="27HW4imVpNi" role="3cqZAp">
           <node concept="1bDJIP" id="27HW4imVpNy" role="lcghm">
             <ref role="1rvKf6" to="yz0i:6ddXmWdP_nH" resolve="generateConstructorPrototype" />

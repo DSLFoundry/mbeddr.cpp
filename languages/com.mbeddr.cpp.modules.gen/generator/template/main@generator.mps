@@ -44,6 +44,7 @@
       <concept id="1070475926800" name="jetbrains.mps.baseLanguage.structure.StringLiteral" flags="nn" index="Xl_RD">
         <property id="1070475926801" name="value" index="Xl_RC" />
       </concept>
+      <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
@@ -84,6 +85,11 @@
       <concept id="1081773326031" name="jetbrains.mps.baseLanguage.structure.BinaryOperation" flags="nn" index="3uHJSO">
         <child id="1081773367579" name="rightExpression" index="3uHU7w" />
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
+      </concept>
+      <concept id="1163668896201" name="jetbrains.mps.baseLanguage.structure.TernaryOperatorExpression" flags="nn" index="3K4zz7">
+        <child id="1163668914799" name="condition" index="3K4Cdx" />
+        <child id="1163668922816" name="ifTrue" index="3K4E3e" />
+        <child id="1163668934364" name="ifFalse" index="3K4GZi" />
       </concept>
       <concept id="1080120340718" name="jetbrains.mps.baseLanguage.structure.AndExpression" flags="nn" index="1Wc70l" />
     </language>
@@ -327,6 +333,7 @@
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
+      <concept id="8329979535468945057" name="jetbrains.mps.lang.smodel.structure.Node_PresentationOperation" flags="ng" index="2Iv5rx" />
       <concept id="1171305280644" name="jetbrains.mps.lang.smodel.structure.Node_GetDescendantsOperation" flags="nn" index="2Rf3mk" />
       <concept id="1171407110247" name="jetbrains.mps.lang.smodel.structure.Node_GetAncestorOperation" flags="nn" index="2Xjw5R" />
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
@@ -2201,6 +2208,59 @@
           </node>
         </node>
       </node>
+      <node concept="17Uvod" id="4lEdwLPbaD_" role="lGtFl">
+        <property role="2qtEX9" value="qualifier" />
+        <property role="P4ACc" value="236f3e56-2360-4657-9b9d-0cb84f56784d/137823117412956363/5001869763281725780" />
+        <node concept="3zFVjK" id="4lEdwLPbaDA" role="3zH0cK">
+          <node concept="3clFbS" id="4lEdwLPcWYK" role="2VODD2">
+            <node concept="3cpWs8" id="4lEdwLPcWYX" role="3cqZAp">
+              <node concept="3cpWsn" id="4lEdwLPcWYL" role="3cpWs9">
+                <property role="TrG5h" value="outerClass" />
+                <node concept="3Tqbb2" id="4lEdwLPcWYM" role="1tU5fm">
+                  <ref role="ehGHo" to="wnzg:4o2nsMgBpPQ" resolve="ClassDeclaration" />
+                </node>
+                <node concept="2OqwBi" id="4lEdwLPcWYQ" role="33vP2m">
+                  <node concept="2OqwBi" id="4lEdwLPcWYS" role="2Oq$k0">
+                    <node concept="3TrEf2" id="4lEdwLPcWYR" role="2OqNvi">
+                      <ref role="3Tt5mk" to="wnzg:6NtgknWJ214" resolve="parentClass" />
+                    </node>
+                    <node concept="30H73N" id="4lEdwLPcWYW" role="2Oq$k0" />
+                  </node>
+                  <node concept="2Xjw5R" id="4lEdwLPcWYN" role="2OqNvi">
+                    <node concept="1xMEDy" id="4lEdwLPcWYP" role="1xVPHs">
+                      <node concept="chp4Y" id="4lEdwLPcWYO" role="ri$Ld">
+                        <ref role="cht4Q" to="wnzg:4o2nsMgBpPQ" resolve="ClassDeclaration" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="4lEdwLPcWZ8" role="3cqZAp">
+              <node concept="3K4zz7" id="4lEdwLPcWYY" role="3clFbG">
+                <node concept="2OqwBi" id="4lEdwLPcWZ0" role="3K4Cdx">
+                  <node concept="37vLTw" id="4lEdwLPcWZ1" role="2Oq$k0">
+                    <ref role="3cqZAo" node="4lEdwLPcWYL" resolve="outerClass" />
+                  </node>
+                  <node concept="3w_OXm" id="4lEdwLPcWYZ" role="2OqNvi" />
+                </node>
+                <node concept="10Nm6u" id="4lEdwLPcWZ2" role="3K4E3e" />
+                <node concept="3cpWs3" id="4lEdwLPcWZ3" role="3K4GZi">
+                  <node concept="2OqwBi" id="4lEdwLPcWZ5" role="3uHU7B">
+                    <node concept="37vLTw" id="4lEdwLPcWZ6" role="2Oq$k0">
+                      <ref role="3cqZAo" node="4lEdwLPcWYL" resolve="outerClass" />
+                    </node>
+                    <node concept="2Iv5rx" id="4lEdwLPcWZ4" role="2OqNvi" />
+                  </node>
+                  <node concept="Xl_RD" id="4lEdwLPcWZ7" role="3uHU7w">
+                    <property role="Xl_RC" value="::" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
       <node concept="1W57fq" id="5i01kANu6rk" role="lGtFl">
         <node concept="3IZrLx" id="5i01kANu6rn" role="3IZSJc">
           <node concept="3clFbS" id="5i01kANu6ro" role="2VODD2">
@@ -2364,6 +2424,59 @@
                     <ref role="3TtcxE" to="x27k:4WTYg$PUiX5" resolve="arguments" />
                   </node>
                   <node concept="30H73N" id="5i01kANtXMK" role="2Oq$k0" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="17Uvod" id="4lEdwLPbaDC" role="lGtFl">
+        <property role="2qtEX9" value="qualifier" />
+        <property role="P4ACc" value="236f3e56-2360-4657-9b9d-0cb84f56784d/137823117412956363/5001869763281725780" />
+        <node concept="3zFVjK" id="4lEdwLPbaDD" role="3zH0cK">
+          <node concept="3clFbS" id="4lEdwLPd3Jf" role="2VODD2">
+            <node concept="3cpWs8" id="4lEdwLPd3Jg" role="3cqZAp">
+              <node concept="3cpWsn" id="4lEdwLPd3Jh" role="3cpWs9">
+                <property role="TrG5h" value="outerClass" />
+                <node concept="3Tqbb2" id="4lEdwLPd3Ji" role="1tU5fm">
+                  <ref role="ehGHo" to="wnzg:4o2nsMgBpPQ" resolve="ClassDeclaration" />
+                </node>
+                <node concept="2OqwBi" id="4lEdwLPd3Jj" role="33vP2m">
+                  <node concept="2OqwBi" id="4lEdwLPd3Jk" role="2Oq$k0">
+                    <node concept="3TrEf2" id="4lEdwLPd3Jl" role="2OqNvi">
+                      <ref role="3Tt5mk" to="wnzg:6NtgknWJ214" resolve="parentClass" />
+                    </node>
+                    <node concept="30H73N" id="4lEdwLPd3Jm" role="2Oq$k0" />
+                  </node>
+                  <node concept="2Xjw5R" id="4lEdwLPd3Jn" role="2OqNvi">
+                    <node concept="1xMEDy" id="4lEdwLPd3Jo" role="1xVPHs">
+                      <node concept="chp4Y" id="4lEdwLPd3Jp" role="ri$Ld">
+                        <ref role="cht4Q" to="wnzg:4o2nsMgBpPQ" resolve="ClassDeclaration" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="4lEdwLPd3Jq" role="3cqZAp">
+              <node concept="3K4zz7" id="4lEdwLPd3Jr" role="3clFbG">
+                <node concept="2OqwBi" id="4lEdwLPd3Js" role="3K4Cdx">
+                  <node concept="37vLTw" id="4lEdwLPd3Jt" role="2Oq$k0">
+                    <ref role="3cqZAo" node="4lEdwLPd3Jh" resolve="outerClass" />
+                  </node>
+                  <node concept="3w_OXm" id="4lEdwLPd3Ju" role="2OqNvi" />
+                </node>
+                <node concept="10Nm6u" id="4lEdwLPd3Jv" role="3K4E3e" />
+                <node concept="3cpWs3" id="4lEdwLPd3Jw" role="3K4GZi">
+                  <node concept="2OqwBi" id="4lEdwLPd3Jx" role="3uHU7B">
+                    <node concept="37vLTw" id="4lEdwLPd3Jy" role="2Oq$k0">
+                      <ref role="3cqZAo" node="4lEdwLPd3Jh" resolve="outerClass" />
+                    </node>
+                    <node concept="2Iv5rx" id="4lEdwLPd3Jz" role="2OqNvi" />
+                  </node>
+                  <node concept="Xl_RD" id="4lEdwLPd3J$" role="3uHU7w">
+                    <property role="Xl_RC" value="::" />
+                  </node>
                 </node>
               </node>
             </node>

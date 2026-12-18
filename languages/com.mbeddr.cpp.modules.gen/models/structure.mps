@@ -109,6 +109,14 @@
     <node concept="t5JxF" id="3J_5hL3JMZ1" role="lGtFl">
       <property role="t5JxN" value="Prototype for constructors in the generator. Used for headers." />
     </node>
+    <node concept="1TJgyi" id="4lEdwLPba_k" role="1TKVEl">
+      <property role="TrG5h" value="qualifier" />
+      <property role="IQ2nx" value="5001869763281725780" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+      <node concept="t5JxF" id="4lEdwLPba_l" role="lGtFl">
+        <property role="t5JxN" value="Enclosing classes of a nested class, each followed by '::' (e.g. Outer::). Not set for a top-level class." />
+      </node>
+    </node>
   </node>
   <node concept="1TIwiD" id="3LE5RBQ$srP">
     <property role="EcuMT" value="4353317802402236149" />
