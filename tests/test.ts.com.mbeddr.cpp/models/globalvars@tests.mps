@@ -8,6 +8,10 @@
     <use id="dd4979e3-3be6-46b3-9e1e-c36309e30758" name="com.mbeddr.cpp.modules" version="0" />
     <use id="2693fc71-9b0e-4b05-ab13-f57227d675f2" name="com.mbeddr.core.util" version="0" />
     <use id="783af01f-87a7-412c-be99-293a162652b5" name="com.mbeddr.core.embedded" version="1" />
+    <use id="61c69711-ed61-4850-81d9-7714ff227fb0" name="com.mbeddr.core.expressions" version="5" />
+    <use id="6d11763d-483d-4b2b-8efc-09336c1b0001" name="com.mbeddr.core.modules" version="5" />
+    <use id="3bf5377a-e904-4ded-9754-5a516023bfaa" name="com.mbeddr.core.pointers" version="0" />
+    <use id="a9d69647-0840-491e-bf39-2eb0805d2011" name="com.mbeddr.core.statements" version="2" />
   </languages>
   <imports>
     <import index="g7jk" ref="r:e06e24a5-d0fa-4f76-9dee-2042532d92a1(com.mbeddr.cpp.base.typesystem)" />
@@ -29,7 +33,10 @@
       <concept id="7691029917083872157" name="jetbrains.mps.lang.test.structure.IRuleReference" flags="ngI" index="2u4UPC">
         <reference id="8333855927540250453" name="declaration" index="39XzEq" />
       </concept>
-      <concept id="428590876651279930" name="jetbrains.mps.lang.test.structure.NodeTypeSystemErrorCheckOperation" flags="ng" index="2DdRWr" />
+      <concept id="428590876651279930" name="jetbrains.mps.lang.test.structure.NodeTypeSystemErrorCheckOperation" flags="ng" index="2DdRWr">
+        <child id="4649457259824818099" name="equationRef" index="MJxsd" />
+      </concept>
+      <concept id="4649457259824807647" name="jetbrains.mps.lang.test.structure.TypesystemEquationReference" flags="ng" index="MGsTx" />
       <concept id="4531408400484511853" name="jetbrains.mps.lang.test.structure.ReportErrorStatementReference" flags="ng" index="2PYRI3" />
       <concept id="5097124989038916362" name="jetbrains.mps.lang.test.structure.TestInfo" flags="ng" index="2XOHcx">
         <property id="5097124989038916363" name="projectPath" index="2XOHcw" />
@@ -44,8 +51,14 @@
       </concept>
     </language>
     <language id="a9d69647-0840-491e-bf39-2eb0805d2011" name="com.mbeddr.core.statements">
+      <concept id="7763322639126652757" name="com.mbeddr.core.statements.structure.ITypeContainingType" flags="ngI" index="2umbIr">
+        <child id="7763322639126652758" name="baseType" index="2umbIo" />
+      </concept>
       <concept id="5806551411806985509" name="com.mbeddr.core.statements.structure.ICanBeStoredInRegister" flags="ngI" index="3emlUr">
         <property id="5806551411806985511" name="storeInRegister" index="3emlUp" />
+      </concept>
+      <concept id="4185783222026475861" name="com.mbeddr.core.statements.structure.StatementList" flags="ng" index="3XIRFW">
+        <child id="4185783222026475862" name="statements" index="3XIRFZ" />
       </concept>
     </language>
     <language id="2d7fadf5-33f6-4e80-a78f-0f739add2bde" name="com.mbeddr.core.buildconfig">
@@ -55,6 +68,9 @@
       <concept id="8719112291175211294" name="com.mbeddr.core.buildconfig.structure.PlatformReference" flags="ng" index="2xfidK">
         <reference id="8719112291175211414" name="template" index="2xfifS" />
       </concept>
+    </language>
+    <language id="3bf5377a-e904-4ded-9754-5a516023bfaa" name="com.mbeddr.core.pointers">
+      <concept id="279446265608459824" name="com.mbeddr.core.pointers.structure.PointerType" flags="ng" index="3wxxNl" />
     </language>
     <language id="2693fc71-9b0e-4b05-ab13-f57227d675f2" name="com.mbeddr.core.util">
       <concept id="4459718605982051949" name="com.mbeddr.core.util.structure.ReportingConfiguration" flags="ng" index="2Q9Fgs">
@@ -77,12 +93,25 @@
       <concept id="7864026881428739843" name="com.mbeddr.cpp.base.structure.GlobalVarDecCPP" flags="ng" index="3Iz7nb" />
     </language>
     <language id="6d11763d-483d-4b2b-8efc-09336c1b0001" name="com.mbeddr.core.modules">
+      <concept id="8967919205527146149" name="com.mbeddr.core.modules.structure.ReturnStatement" flags="ng" index="2BFjQ_">
+        <child id="8967919205527146150" name="expression" index="2BFjQA" />
+      </concept>
+      <concept id="8105003328814797298" name="com.mbeddr.core.modules.structure.IFunctionLike" flags="ngI" index="2H9T1B">
+        <child id="5708867820623310661" name="arguments" index="1UOdpc" />
+      </concept>
       <concept id="6437088627575722813" name="com.mbeddr.core.modules.structure.Module" flags="ng" index="N3F4X">
         <child id="6437088627575722833" name="contents" index="N3F5h" />
       </concept>
+      <concept id="6437088627575724001" name="com.mbeddr.core.modules.structure.Function" flags="ng" index="N3Fnx">
+        <child id="4185783222026475860" name="body" index="3XIRFX" />
+      </concept>
       <concept id="8934095934011938595" name="com.mbeddr.core.modules.structure.EmptyModuleContent" flags="ng" index="2NXPZ9" />
+      <concept id="7892328519581704407" name="com.mbeddr.core.modules.structure.Argument" flags="ng" index="19RgSI" />
       <concept id="6610873504380335822" name="com.mbeddr.core.modules.structure.GlobalVariableDeclaration" flags="ng" index="1S7NMz">
         <child id="2771264470558526601" name="init" index="1cecVj" />
+      </concept>
+      <concept id="2093108837558505658" name="com.mbeddr.core.modules.structure.ArgumentRef" flags="ng" index="3ZUYvv">
+        <reference id="2093108837558505659" name="arg" index="3ZUYvu" />
       </concept>
     </language>
     <language id="783af01f-87a7-412c-be99-293a162652b5" name="com.mbeddr.core.embedded">
@@ -111,6 +140,10 @@
       <concept id="3005510381523579442" name="com.mbeddr.core.expressions.structure.UnaryExpression" flags="ng" index="2aKSnQ">
         <child id="7254843406768839760" name="expression" index="1_9fRO" />
       </concept>
+      <concept id="1664480272136214700" name="com.mbeddr.core.expressions.structure.CharLiteral" flags="ng" index="biBdh">
+        <property id="1664480272136214701" name="value" index="biBdg" />
+      </concept>
+      <concept id="1664480272136207708" name="com.mbeddr.core.expressions.structure.CharType" flags="ng" index="biTqx" />
       <concept id="2212975673976017893" name="com.mbeddr.core.expressions.structure.NumericLiteral" flags="ng" index="2hns93">
         <property id="2212975673976043696" name="value" index="2hmy$m" />
       </concept>
@@ -269,6 +302,89 @@
         <node concept="7CXmI" id="32KsbhSQC1g" role="lGtFl">
           <node concept="7OXhh" id="32KsbhSQC1x" role="7EUXB">
             <property role="GvXf4" value="true" />
+          </node>
+        </node>
+        <node concept="2NXPZ9" id="6pWeOdrMmmv" role="N3F5h" />
+        <node concept="3Iz7nb" id="6pWeOdrMmmw" role="N3F5h">
+          <property role="TrG5h" value="c16c" />
+          <node concept="uUSXO" id="6pWeOdrMmmx" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+          </node>
+          <node concept="biBdh" id="6pWeOdrMmmy" role="1cecVj">
+            <property role="biBdg" value="a" />
+          </node>
+          <node concept="7CXmI" id="6pWeOdrZDAO" role="lGtFl">
+            <node concept="7OXhh" id="6pWeOdrZDEi" role="7EUXB">
+              <property role="GvXf4" value="true" />
+            </node>
+          </node>
+        </node>
+        <node concept="3Iz7nb" id="6pWeOdrMmmz" role="N3F5h">
+          <property role="TrG5h" value="char32c" />
+          <node concept="uB6jA" id="6pWeOdrMmm$" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+          </node>
+          <node concept="biBdh" id="6pWeOdrMmm_" role="1cecVj">
+            <property role="biBdg" value="a" />
+          </node>
+          <node concept="7CXmI" id="6pWeOdrZDMF" role="lGtFl">
+            <node concept="7OXhh" id="6pWeOdrZDP9" role="7EUXB">
+              <property role="GvXf4" value="true" />
+            </node>
+          </node>
+        </node>
+        <node concept="3Iz7nb" id="6pWeOdrMmmA" role="N3F5h">
+          <property role="TrG5h" value="wcharc" />
+          <node concept="uB6hA" id="6pWeOdrMmmB" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+          </node>
+          <node concept="biBdh" id="6pWeOdrMmmC" role="1cecVj">
+            <property role="biBdg" value="a" />
+          </node>
+          <node concept="7CXmI" id="6pWeOdrZE26" role="lGtFl">
+            <node concept="7OXhh" id="6pWeOdrZE5$" role="7EUXB">
+              <property role="GvXf4" value="true" />
+            </node>
+          </node>
+        </node>
+        <node concept="2NXPZ9" id="4lEdwLPdgdR" role="N3F5h" />
+        <node concept="N3Fnx" id="4lEdwLPdhCi" role="N3F5h">
+          <property role="TrG5h" value="charPointerIsNoWideCharPointer" />
+          <node concept="3wxxNl" id="4lEdwLPdhCj" role="2C2TGm">
+            <property role="2c7vTL" value="false" />
+            <property role="2caQfQ" value="false" />
+            <node concept="uUSXO" id="4lEdwLPdhCk" role="2umbIo">
+              <property role="2c7vTL" value="false" />
+              <property role="2caQfQ" value="false" />
+            </node>
+          </node>
+          <node concept="19RgSI" id="4lEdwLPdhCl" role="1UOdpc">
+            <property role="TrG5h" value="cp" />
+            <node concept="3wxxNl" id="4lEdwLPdhCm" role="2C2TGm">
+              <property role="2c7vTL" value="false" />
+              <property role="2caQfQ" value="false" />
+              <node concept="biTqx" id="4lEdwLPdhCn" role="2umbIo">
+                <property role="2c7vTL" value="false" />
+                <property role="2caQfQ" value="false" />
+              </node>
+            </node>
+          </node>
+          <node concept="3XIRFW" id="4lEdwLPdhCo" role="3XIRFX">
+            <node concept="2BFjQ_" id="4lEdwLPdhCp" role="3XIRFZ">
+              <node concept="3ZUYvv" id="4lEdwLPdhCq" role="2BFjQA">
+                <ref role="3ZUYvu" node="4lEdwLPdhCl" resolve="cp" />
+              </node>
+              <node concept="7CXmI" id="4lEdwLPdilF" role="lGtFl">
+                <node concept="2DdRWr" id="4lEdwLPdilG" role="7EUXB">
+                  <node concept="MGsTx" id="4lEdwLPdilH" role="MJxsd">
+                    <ref role="39XzEq" to="p3tm:1n2NswIiP$C" />
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
         </node>
       </node>
