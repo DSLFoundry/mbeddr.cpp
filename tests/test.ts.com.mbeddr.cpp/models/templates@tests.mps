@@ -24,7 +24,10 @@
       <concept id="7691029917083872157" name="jetbrains.mps.lang.test.structure.IRuleReference" flags="ngI" index="2u4UPC">
         <reference id="8333855927540250453" name="declaration" index="39XzEq" />
       </concept>
-      <concept id="428590876651279930" name="jetbrains.mps.lang.test.structure.NodeTypeSystemErrorCheckOperation" flags="ng" index="2DdRWr" />
+      <concept id="428590876651279930" name="jetbrains.mps.lang.test.structure.NodeTypeSystemErrorCheckOperation" flags="ng" index="2DdRWr">
+        <child id="4649457259824818099" name="equationRef" index="MJxsd" />
+      </concept>
+      <concept id="4649457259824807647" name="jetbrains.mps.lang.test.structure.TypesystemEquationReference" flags="ng" index="MGsTx" />
       <concept id="4531408400484511853" name="jetbrains.mps.lang.test.structure.ReportErrorStatementReference" flags="ng" index="2PYRI3" />
       <concept id="5097124989038916362" name="jetbrains.mps.lang.test.structure.TestInfo" flags="ng" index="2XOHcx">
         <property id="5097124989038916363" name="projectPath" index="2XOHcw" />
@@ -579,9 +582,23 @@
                   <node concept="3TlMh9" id="6XKbQvbAe9D" role="3Ct3U9">
                     <property role="2hmy$m" value="1" />
                   </node>
+                  <node concept="7CXmI" id="6XKbQvbAfAi" role="lGtFl">
+                    <node concept="1TM$A" id="2cA2PdZprPG" role="7EUXB">
+                      <node concept="2PYRI3" id="6pWeOdrugHU" role="3lydEf">
+                        <ref role="39XzEq" to="h6rj:1iZHTjWOP9R" />
+                      </node>
+                    </node>
+                  </node>
                 </node>
-                <node concept="7CXmI" id="6XKbQvbAfAi" role="lGtFl">
-                  <node concept="1TM$A" id="2cA2PdZprPG" role="7EUXB" />
+                <node concept="3TlMh9" id="6pWeOdrugHV" role="3O_q_j">
+                  <property role="2hmy$m" value="1" />
+                  <node concept="7CXmI" id="6pWeOdruheO" role="lGtFl">
+                    <node concept="2DdRWr" id="6pWeOdruheP" role="7EUXB">
+                      <node concept="MGsTx" id="4lEdwLPdiQA" role="MJxsd">
+                        <ref role="39XzEq" to="p3tm:7U4vk8Q2gX9" />
+                      </node>
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
